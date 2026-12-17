@@ -168,7 +168,7 @@ export function buildTown(scene, env, content, quality) {
   [[-12, 8], [12, -8], [-12, -8], [12, 8]].forEach(([x, z]) => lamp(x * 1.12, z * 1.5));
   bench(-7, 12.5, 2.6); bench(7, -12.5, -.5); bench(-13, -3, 1.6); bench(13, 3, -1.6);
   flowerBed(-11, 5, 3, 1.4); flowerBed(11, -5, 3, 1.4);
-  zone('welcome', 'Welcome Plaza', 'Where every journey starts', 0, 6, 24, '⌂', [0, 28, 0], '#ffd166');
+  zone('welcome', 'Welcome Plaza', 'Where every journey starts', 0, 6, 24, '⌂', [0, 21.5, 0], '#ffd166');
 
   build();
   /* ======================= B. COLLEGE CAMPUS (0, -70) ======================= */
@@ -376,7 +376,7 @@ export function buildTown(scene, env, content, quality) {
       glass: interior('home', { wall: '#efe4d2', floor: '#8a6a4a', lit: .45 }), win: { w: 1.1, h: 1.4, gap: 2.9, frame: 'white' }, entrance: { w: 1.2, h: 2.2 } });
     solid(36, z, 8, 7, 8, '#e0c7b5');
   }
-  zone('internships', 'Internship Avenue', 'Where I learned on the job', 50, 0, 22, '💼', [50, 0, 0], '#3f7fd9');
+  zone('internships', 'Internship Avenue', 'Where I learned on the job', 50, 0, 22, '💼', [44.9, -9, 0], '#3f7fd9');
   offices.forEach(o => zone(o.id, o.sub, ({ electrobtech: 'Web Development & QA internship', pocketplans: 'Developer internship · where I work now', mindmatrix: 'Android app development internship' })[o.id] || 'Internship', 58, o.z, 7, '🏢', [56, o.z, 0], o.color));
 
   build();
@@ -768,7 +768,7 @@ export function buildTown(scene, env, content, quality) {
   // green street-name boards at the crossings
   for (const [nx, nz, ry] of [[3.4, RZ0 + 4.2, S], [-3.4, RZ1 - 4.2, N], [RX0 + 4.2, 3.4, E]]) {
     B.cyl(M.dark, .05, .05, 2.33, nx, 0, nz, 8); post(nx, nz, .12);
-    signAt('Chandapura Road', nx, 2.55, nz, ry, { width: 2.4, ratio: .2, bg: '#1f6f43', fg: '#ffffff', size: .5, double: true, radius: .05 });
+    for (const back of [0, PI]) signAt('Chandapura Road', nx + Math.sin(ry + back) * .02, 2.55, nz + Math.cos(ry + back) * .02, ry + back, { width: 2.4, ratio: .2, bg: '#1f6f43', fg: '#ffffff', size: .5, radius: .05 });
   }
 
   // BMTC bus stops: a shelter with a bench on the outer footpath, facing the road
