@@ -3,7 +3,7 @@
   "private": true,
   "description": "Static portfolio. Only the 3D world (src/world/) is bundled; the output js/world.min.js is committed so GitHub Pages can serve it as-is.",
   "scripts": {
-    "build": "npm run build:world && npm run build:game",
+    "build": "npm run build:world && npm run build:game && node scripts/vercel-out.mjs",
     "watch": "esbuild src/world/main.js --bundle --format=esm --target=es2020 --sourcemap --outfile=js/world.min.js --watch",
     "build:world": "esbuild src/world/main.js --bundle --minify --format=esm --target=es2020 --outfile=js/world.min.js",
     "build:game": "esbuild src/game/main.js --bundle --format=esm --minify --target=es2020 --alias:postprocessing=./src/game/shims/postprocessing.js --outfile=js/game.min.js"
