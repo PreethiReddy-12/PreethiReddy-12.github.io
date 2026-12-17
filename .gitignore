@@ -3,3 +3,5 @@ _*.html
 Thumbs.db
 desktop.ini
 node_modules/
+public/
+.vercel/
