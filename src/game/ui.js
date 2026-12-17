@@ -55,7 +55,7 @@ export function createUI({ content, town, game }) {
   const hobbyCard = h => { const k = hobbyKind(h); return `<div class="card${k ? ' clickable' : ''}"${k ? ` data-hobby="${k}" data-card tabindex="0" role="button"` : ''}><b>${esc(h.title)}${k ? ' <span style="color:var(--a)">→ watch me</span>' : ''}</b><p>${linkify(h.text)}</p></div>`; };
   const hobby = name => C.hobbies.find(h => new RegExp(name, 'i').test(h.title));
   const cvBtn = `<a class="btn" href="${esc(C.cv)}" download>Download résumé ↓</a>`;
-  const classic = (hash, text = 'See it on the classic portfolio') => `<a class="btn" href="index.html${hash}">${text} ↗</a>`;
+  const classic = (hash, text = 'See it on the classic portfolio') => `<a class="btn" href="index.html?classic${hash}">${text} ↗</a>`;
   const findCred = re => C.creds.find(c => re.test(c.label + ' ' + c.title));
 
   const QUICK = [
@@ -181,7 +181,7 @@ export function createUI({ content, town, game }) {
 
     playground: () => head('Arcade', esc(C.playground.title), C.playground.text, '#ff5d8f') + `<div class="sheet-body">
       <p>The playground on my classic portfolio has three modes you can try in your browser:</p><p>${chips(C.playground.modes)}</p>
-      <div class="row-btns"><a class="btn primary" href="index.html#playground">Open the playground ↗</a></div></div>`,
+      <div class="row-btns"><a class="btn primary" href="index.html?classic#playground">Open the playground ↗</a></div></div>`,
 
     project: ({ index }) => {
       const p = C.projects[index]; if (!p) return '';
