@@ -7,16 +7,47 @@
 <meta name="theme-color" content="#f3f7fe" media="(prefers-color-scheme: light)">
 <title>Preethi A R — Aspiring QA Engineer &amp; Software Developer</title>
 <meta name="description" content="Preethi A R — aspiring QA engineer and software developer from Bengaluru. B.E. in AI & ML (2026). Projects in testing, web, mobile and AI.">
+<link rel="canonical" href="https://preethireddy-12.github.io/">
+<meta name="author" content="Preethi A R">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Preethi A R — Aspiring QA Engineer &amp; Software Developer">
+<meta property="og:description" content="Fresh B.E. graduate in AI & ML from Bengaluru. Projects in testing, web, mobile and AI. Open to QA and developer roles.">
+<meta property="og:url" content="https://preethireddy-12.github.io/">
+<meta property="og:image" content="https://preethireddy-12.github.io/photo.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Preethi A R",
+  "url": "https://preethireddy-12.github.io/",
+  "image": "https://preethireddy-12.github.io/photo.jpg",
+  "jobTitle": "Aspiring QA Engineer & Software Developer",
+  "email": "mailto:preethiaraiml2026@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN" },
+  "alumniOf": "The Oxford College of Engineering (VTU)",
+  "worksFor": { "@type": "Organization", "name": "PocketPlans Entertainment Pvt. Ltd." },
+  "knowsAbout": ["Manual testing", "Playwright", "Postman", "JMeter", "OWASP ZAP", "Python", "JavaScript", "React", "SQL"],
+  "sameAs": ["https://github.com/PreethiReddy-12", "https://www.linkedin.com/in/preethiar1226", "https://www.instagram.com/preethi_r_reddy26"]
+}
+</script>
 <script>
   // apply saved theme before first paint to avoid a flash
   (function () {
     let t = null;
     try { t = localStorage.getItem('theme'); } catch (e) {}
-    if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    // no saved choice: follow the visitor's clock (light 6 AM to 7 PM, dark at night)
+    if (t !== 'light' && t !== 'dark') { var hr = new Date().getHours(); t = hr >= 6 && hr < 19 ? 'light' : 'dark'; }
     document.documentElement.dataset.theme = t;
     try { const a = localStorage.getItem('accent'); if (['ocean', 'sunset', 'lime', 'aurora', 'rose', 'emerald', 'gold'].includes(a)) document.documentElement.dataset.accent = a; } catch (e) {}
+    // reserve room for the 3D avatar if this browser can probably draw it; js/world.min.js
+    // confirms with "has-3d" or falls back to the photo with "no-3d"
+    const cls = document.documentElement.classList;
+    if ('noModule' in HTMLScriptElement.prototype && window.WebGLRenderingContext) cls.add('w3d'); else cls.add('no-3d');
   })();
 </script>
+<link rel="modulepreload" href="js/world.min.js">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%2360a5fa%27/%3E%3Cstop offset=%271%27 stop-color=%27%23a5b4fc%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230a0f1e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Georgia,serif%27 font-style=%27italic%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27url(%23g)%27%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -563,6 +594,21 @@
   .drop { position: absolute; top: 18%; width: 6px; height: 9px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #7dd3fc; animation: fall .8s ease-in forwards; }
   @keyframes fall { to { transform: translateY(60px); opacity: 0; } }
 
+  /* freelance: a tiny site that builds itself */
+  .builder { display: grid; place-items: center; background: radial-gradient(circle at 50% 100%, color-mix(in srgb, #8ab4f8 20%, #070c19), #070c19 70%); }
+  .mini-site { width: 74%; height: 66%; border-radius: 8px; background: #f3f5fb; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 10px 30px -10px rgba(0,0,0,.6); }
+  .ms-bar { height: 12px; background: #dde2ee; display: flex; gap: 3px; align-items: center; padding: 0 5px; flex-shrink: 0; }
+  .ms-bar i { width: 4px; height: 4px; border-radius: 50%; background: #ff5f57; } .ms-bar i:nth-child(2) { background: #febc2e; } .ms-bar i:nth-child(3) { background: #28c840; }
+  .ms-hero, .ms-cards span { opacity: 0; transform: translateY(6px); transition: opacity .4s, transform .4s; }
+  .ms-hero { margin: 6px; flex: 1; border-radius: 5px; background: linear-gradient(120deg, #3f7fd9, #8b5cf6); }
+  .ms-cards { display: flex; gap: 5px; margin: 0 6px 6px; height: 30%; }
+  .ms-cards span { flex: 1; border-radius: 4px; background: #fff; border: 1px solid #dde2ee; }
+  .builder[data-step="1"] .ms-hero, .builder[data-step="2"] .ms-hero, .builder[data-step="3"] .ms-hero { opacity: 1; transform: none; }
+  .builder[data-step="2"] .ms-cards span, .builder[data-step="3"] .ms-cards span { opacity: 1; transform: none; }
+  .builder[data-step="3"] .mini-site { outline: 2px solid #4ade80; outline-offset: 3px; }
+  .builder .build-btn { position: absolute; top: 8px; right: 8px; padding: 5px 11px; font-size: 12px; background: rgba(255,255,255,.08); color: #e8eefc; border-color: rgba(255,255,255,.2); }
+
+  @media (min-width: 1100px) { .hobbies { grid-template-columns: repeat(4, 1fr); } }
   @media (max-width: 980px) { .hobbies { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 640px) { .hobbies { grid-template-columns: 1fr; } .hobby { flex-direction: row; } .h-stage { width: 46%; flex-shrink: 0; height: auto; min-height: 130px; } .vf-meta { font-size: 8.5px; } .pg-text { font-size: 12.5px; } .page { padding: 8px 9px; } .vf-bottom { bottom: 26px; } .vf-corner { width: 9px; height: 9px; } .h-body { align-self: center; } }
 
@@ -670,10 +716,195 @@
     .email-row .btn { margin-left: 0; }
     .term-body { font-size: 12px; height: 300px; }
   }
+
+  /* =====================================================================
+     3D layer (js/world.min.js, source in src/world/)
+     html.w3d    = the browser can probably draw it, room is reserved
+     html.has-3d = the 3D world is running
+     html.no-3d  = fallback: the photo stands in for the avatar
+     ===================================================================== */
+  #world { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0; transition: opacity 1.4s ease; }
+  .has-3d #world { opacity: 1; }
+  .has-3d .aurora { display: none; }
+  :root { --panel: color-mix(in srgb, var(--bg-2) 86%, transparent); }
+
+  /* avatar slots: empty boxes the avatar stands in */
+  .av-slot { display: none; position: relative; }
+  .w3d .av-slot { display: block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .no-3d .hero-slot { display: block; cursor: default; }
+  .av-fallback { display: none; }
+  .no-3d .av-fallback { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom;
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent); mask-image: linear-gradient(to bottom, #000 78%, transparent); }
+  /* while the 3D world loads, a soft glowing floor marks where she will land */
+  .hero-slot::after { content: ""; position: absolute; left: 50%; bottom: 1%; width: 52%; height: 9%; transform: translateX(-50%); border-radius: 50%;
+    background: radial-gradient(closest-side, color-mix(in srgb, var(--a1) 45%, transparent), transparent); opacity: 0; transition: opacity .6s; animation: floorGlow 2.4s ease-in-out infinite; }
+  .w3d:not(.has-3d) .hero-slot::after { opacity: 1; }
+  @keyframes floorGlow { 50% { transform: translateX(-50%) scale(1.15); } }
+
+  /* speech bubble that follows her head */
+  .av-bubble { position: fixed; left: 0; top: 0; z-index: 45; pointer-events: none; max-width: min(260px, 72vw); width: max-content; padding: 9px 14px; border-radius: 14px;
+    background: var(--bg-2); color: var(--text); border: 1px solid var(--line); font-size: 14px; font-weight: 500; line-height: 1.35;
+    box-shadow: 0 18px 40px -18px rgba(0,0,0,.55); opacity: 0; scale: .7; transform-origin: var(--tail, 50%) 100%; transition: opacity .25s, scale .35s cubic-bezier(.3,1.6,.5,1); }
+  .av-bubble.on { opacity: 1; scale: 1; }
+  .av-bubble::after { content: ""; position: absolute; top: 100%; left: var(--tail, 50%); margin-left: -7px; border: 7px solid transparent; border-top-color: var(--bg-2); }
+  .av-bubble::before { content: ""; position: absolute; top: calc(100% + 1px); left: var(--tail, 50%); margin-left: -8px; border: 8px solid transparent; border-top-color: var(--line); z-index: -1; }
+
+  /* hero: text on the left, the avatar's stage on the right */
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 12px; align-items: center; }
+  .hero-text { position: relative; z-index: 2; }
+  .hero-stage { position: relative; height: min(74vh, 700px); min-height: 460px; }
+  .hero-slot { position: absolute; inset: 0; }
+  .hero-stage .hc-badge { z-index: 3; pointer-events: none; }
+  .hero-stage .hc-b1 { left: 0; right: auto; top: auto; bottom: 18%; }
+  .hero-stage .hc-b2 { right: 0; left: auto; top: 14%; bottom: auto; }
+  .no-3d .hero-stage .hc-badge, .w3d:not(.has-3d) .hero-stage .hc-badge { opacity: 0; }
+  .hero-stage .hc-badge { transition: opacity .8s .9s; }
+  .av-hint { position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); font-size: 10px; opacity: 0; transition: opacity .6s; pointer-events: none; white-space: nowrap; }
+  .has-3d .av-hint { opacity: .65; transition-delay: 2.5s; }
+  .has-3d .av-hint.gone { opacity: 0; transition-delay: 0s; }
+  .hero-card { display: none; }
+  @media (min-width: 1100px) {
+    .hero h1 { font-size: clamp(56px, 7.6vw, 124px); }
+    .hero .intro { max-width: 580px; }
+  }
+  .hero .stats { margin-top: 28px; }
+
+  /* section headers keep a small stage on the right for the avatar */
+  .w3d .sh { grid-template-columns: 120px minmax(0, 1fr) auto; align-items: end; }
+  .sh-slot { width: 180px; height: 240px; margin: -40px 0 -24px; }
+  .cta-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .cta-row > div:first-child { min-width: 0; }
+  .contact-slot { width: 230px; height: 310px; flex-shrink: 0; margin-bottom: 30px; }
+
+  /* about: layered 3D frame (the cutout pops out in front of its card) + the floating code card */
+  .about-media { display: grid; gap: 0; align-content: start; }
+  .portrait { perspective: 1100px; }
+  .frame3d { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateY(var(--fy, -7deg)) rotateX(var(--fx, 3deg)); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .frame-back { position: absolute; inset: 14% 3% 6%; border-radius: 26px; border: 1px solid var(--line); transform: translateZ(-50px);
+    background: radial-gradient(circle at 28% 22%, color-mix(in srgb, var(--a1) 42%, transparent), transparent 58%),
+      radial-gradient(circle at 80% 85%, color-mix(in srgb, var(--a3) 32%, transparent), transparent 55%),
+      linear-gradient(160deg, color-mix(in srgb, var(--a2) 22%, var(--bg-2)), var(--bg-2));
+    box-shadow: 0 50px 90px -40px rgba(0,0,0,.55); }
+  .portrait .frame3d img { transform: translateZ(30px); }
+  .portrait:hover .frame3d img { transform: translateZ(46px) scale(1.02); }
+  .portrait .frame3d .cap { transform: translateZ(80px); }
+  .code-card { display: block; position: relative; z-index: 3; margin: -70px -24px 0 24px; transform: perspective(900px) rotateY(-9deg) rotateX(5deg); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .code-card:hover { transform: perspective(900px) rotateY(-3deg) rotateX(2deg) translateY(-4px); }
+  .code-card .hc-code { font-size: 11px; min-height: 0; padding: 14px 16px 16px; overflow-x: auto; }
+  .code-card.rv { opacity: 0; transform: perspective(900px) rotateY(-30deg) rotateX(10deg) translateZ(-80px); }
+  .code-card.rv.in { opacity: 1; transform: perspective(900px) rotateY(-9deg) rotateX(5deg); }
+  .code-card.rv.in:hover { transform: perspective(900px) rotateY(-3deg) rotateX(2deg) translateY(-4px); }
+
+  /* projects: real depth. Parts of each card lift toward you on hover. (No overflow or
+     backdrop-filter on the card: both would flatten the 3D.) */
+  .grid { perspective: 1600px; }
+  .card { overflow: visible; transform-style: preserve-3d; background: var(--panel); }
+  .card::before { border-radius: inherit; }
+  .card > * { transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+  @media (hover: hover) {
+    .card:hover .card-top { transform: translateZ(24px); }
+    .card:hover h3 { transform: translateZ(46px); }
+    .card:hover p { transform: translateZ(18px); }
+    .card:hover .stack { transform: translateZ(30px); }
+    .card:hover .actions, .card:hover .private { transform: translateZ(38px); }
+  }
+  .card.rv { opacity: 0; transform: translateY(60px) rotateX(-24deg) translateZ(-90px); transform-origin: 50% 100%;
+    transition: opacity .8s ease var(--d, 0s), transform 1s cubic-bezier(.2,.7,.2,1) var(--d, 0s), border-color .25s, box-shadow .3s; }
+  .card.rv.in { opacity: 1; transform: none; }
+  .card.rv.settled { transition: transform .3s ease, border-color .25s, box-shadow .3s, opacity .3s; }
+  .card:hover { box-shadow: 0 30px 60px -28px var(--a2), 0 0 0 1px transparent; }
+
+  /* skills: globe + list */
+  .skills-3d { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 40px; align-items: center; }
+  .globe-wrap { position: relative; height: 460px; perspective: 1000px; display: grid; place-items: center; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+  .globe-wrap.drag { cursor: grabbing; }
+  .globe { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
+  .g-sphere { position: absolute; left: 50%; top: 50%; translate: -50% -50%; transform-style: preserve-3d; pointer-events: none; }
+  .g-sphere i { position: absolute; inset: 0; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--a1) 30%, transparent); }
+  .g-sphere i:nth-child(1) { transform: rotateY(90deg); }
+  .g-sphere i:nth-child(2) { transform: rotateX(90deg); }
+  .g-sphere i:nth-child(3) { transform: rotateY(45deg); border-color: color-mix(in srgb, var(--a2) 22%, transparent); }
+  .g-sphere i:nth-child(4) { transform: rotateY(-45deg); border-color: color-mix(in srgb, var(--a3) 22%, transparent); }
+  .g-core { position: absolute; width: 150px; height: 150px; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--a2) 55%, transparent), color-mix(in srgb, var(--a1) 18%, transparent) 55%, transparent 72%); filter: blur(6px); }
+  .g-chip { position: absolute; left: 0; top: 0; white-space: nowrap; font-family: var(--mono); font-size: 12.5px; padding: 7px 13px; border-radius: 99px; cursor: pointer;
+    color: var(--text); background: var(--panel); border: 1px solid var(--line); box-shadow: 0 10px 24px -14px rgba(0,0,0,.5); transition: border-color .2s, color .2s, background .2s; }
+  .g-chip.g0 { border-color: color-mix(in srgb, var(--a1) 55%, var(--line)); }
+  .g-chip.g1 { border-color: color-mix(in srgb, var(--a2) 55%, var(--line)); }
+  .g-chip.g2 { border-color: color-mix(in srgb, var(--a3) 55%, var(--line)); }
+  .g-chip:hover { background: var(--grad); color: var(--accent-ink); border-color: transparent; }
+  .g-chip.none { cursor: default; }
+  .g-chip.none:hover { background: var(--panel); color: var(--text); }
+  .globe-hint { position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); font-size: 10px; white-space: nowrap; }
+
+  /* journey: a timeline that lights up as you scroll, with glass step cards */
+  .tl::before { width: 2px; left: 6px; background: var(--line); }
+  .tl::after { content: ""; position: absolute; left: 6px; top: 8px; width: 2px; height: calc((100% - 16px) * var(--tlp, 0)); background: var(--grad); box-shadow: 0 0 14px var(--a1); border-radius: 2px; }
+  .step { padding: 22px 26px; margin-bottom: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); transform-style: preserve-3d; }
+  .step:last-child { padding-bottom: 22px; margin-bottom: 0; }
+  .step::before { left: -33px; top: 28px; width: 16px; height: 16px; border: 0; z-index: 1;
+    background: radial-gradient(circle at 35% 30%, #ffffffcc, var(--a1) 45%, color-mix(in srgb, var(--a1) 45%, #000) 100%);
+    box-shadow: 0 0 0 4px var(--bg); filter: grayscale(1) brightness(.7); transition: filter .5s, box-shadow .5s, transform .5s; }
+  .step.lit::before { filter: none; transform: scale(1.15); box-shadow: 0 0 0 4px var(--bg), 0 0 18px 2px var(--a1); }
+  .step.rv { opacity: 0; transform: perspective(1000px) rotateY(16deg) translateX(-30px) translateZ(-70px); transform-origin: 0 50%;
+    transition: opacity .8s ease var(--d, 0s), transform 1s cubic-bezier(.2,.7,.2,1) var(--d, 0s), border-color .25s; }
+  .step.rv.in { opacity: 1; transform: none; }
+  .step.rv.settled { transition: transform .3s ease, border-color .25s, opacity .3s; }
+  .step:hover { border-color: var(--line-2); }
+
+  /* glass panels so the 3D world shows softly through */
+  .has-3d .creds > div, .has-3d .hobby, .has-3d .modes, .has-3d .skill-row .chip { background: var(--panel); }
+  .has-3d .composer { background: var(--panel); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  .has-3d .facts { background: var(--line); }
+  .creds > div, .hobby { transition: transform .3s ease, box-shadow .3s, border-color .3s; }
+
+  @media (max-width: 1100px) {
+    .sh-slot { width: 150px; height: 200px; }
+    .contact-slot { width: 190px; height: 260px; }
+  }
+  @media (max-width: 980px) {
+    .about-media { max-width: 360px; }
+    .skills-3d { grid-template-columns: 1fr; gap: 12px; }
+    .globe-wrap { height: 380px; }
+  }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 0; }
+    .hero-stage { order: -1; height: 36svh; min-height: 250px; margin: -10px 0 8px; }
+    .no-3d .hero-stage { height: 300px; }
+    .hero-stage .hc-badge { font-size: 10.5px; padding: 6px 10px; }
+    .hero-stage .hc-b1 { bottom: 10%; } .hero-stage .hc-b2 { top: 6%; }
+    .av-hint { bottom: 4px; left: auto; right: 4px; transform: none; }
+  }
+  @media (max-width: 720px) {
+    .w3d .sh { grid-template-columns: minmax(0, 1fr) 92px; align-items: end; }
+    .w3d .sh .num { grid-column: 1 / -1; }
+    .sh-slot { width: 92px; height: 140px; margin: -10px 0 -6px; }
+    .contact-slot { width: 104px; height: 160px; margin-bottom: 40px; }
+    .cta-row { gap: 4px; }
+    .globe-wrap { height: 320px; }
+    .g-chip { font-size: 11px; padding: 6px 10px; }
+    .code-card { margin: -50px 0 0 10px; }
+    .code-card .hc-code { font-size: 10px; }
+    .step { padding: 18px 18px; }
+    .step::before { top: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card.rv, .step.rv, .code-card.rv { opacity: 1; transform: none; transition: none; }
+    .hero-slot::after, .frame3d { animation: none; transition: none; }
+  }
+  @media print {
+    #world, .av-bubble, .av-slot, .hero-stage, .globe-wrap, .code-card { display: none !important; }
+    .card.rv, .step.rv { opacity: 1 !important; transform: none !important; }
+  }
+.world-btn { background: linear-gradient(135deg, var(--a1), var(--a2)); color: #fff; border-color: transparent; }
+  .world-btn:hover { filter: brightness(1.08); }
+  .nav-world b { color: var(--a2); }
 </style>
 </head>
 <body>
 <div class="spot" id="spot"></div>
+<canvas id="world" aria-hidden="true"></canvas>
+<div class="av-bubble" id="avBubble" aria-hidden="true"></div>
 <div class="progress" id="progress"></div>
 
 <header id="hdr">
@@ -686,6 +917,7 @@
       <a href="#playground"><b>_04</b>_Playground</a>
       <a href="#journey"><b>_05</b>_Journey</a>
       <a href="#contact"><b>_06</b>_Contact</a>
+      <a href="world.html" class="nav-world"><b>✦</b>_3D_World</a>
     </nav>
     <div class="nav-tools">
       <button class="k-btn" id="kBtn" aria-label="Open command menu">Ctrl K</button>
@@ -712,28 +944,34 @@
   <!-- HERO -->
   <div class="wrap hero">
     <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="hero-card" id="heroCard" aria-hidden="true">
-      <div class="hc-win">
-        <div class="term-bar"><i></i><i></i><i></i><span>preethi.ts</span></div>
-        <pre class="hc-code" id="hcCode"></pre>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="badge mono rv"><span class="dot"></span> Fresher · Class of 2026 · Open to work</div>
+        <div class="hello rv">Hello, I'm</div>
+        <h1 class="rv">Preethi <span class="it">A R</span></h1>
+        <div class="role rv" aria-live="polite">Aspiring <span class="typed" id="typed">QA Engineer</span><span class="caret"></span></div>
+        <p class="intro rv">A <strong>fresh B.E. graduate in AI &amp; ML</strong> who enjoys finding bugs before users do and building small apps to learn new things. I'm looking for my first full-time role as a <strong>QA Tester or Software Developer</strong>.</p>
+        <div class="cta rv">
+          <a href="#projects" class="btn primary">See my projects ↓</a>
+          <a href="world.html" class="btn world-btn">Explore my 3D world ✦</a>
+          <a href="Preethi_A_R_Resume.pdf" class="btn" download>Download CV</a>
+          <a href="https://github.com/PreethiReddy-12" class="btn" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
       </div>
-      <div class="hc-badge hc-b1"><span class="dot"></span>8 tests passed</div>
-      <div class="hc-badge hc-b2">openToWork: <b>true</b></div>
-    </div>
-    <div class="badge mono rv"><span class="dot"></span> Fresher · Class of 2026 · Open to work</div>
-    <div class="hello rv">Hello, I'm</div>
-    <h1 class="rv">Preethi <span class="it">A R</span></h1>
-    <div class="role rv" aria-live="polite">Aspiring <span class="typed" id="typed">QA Engineer</span><span class="caret"></span></div>
-    <p class="intro rv">A <strong>fresh B.E. graduate in AI &amp; ML</strong> who enjoys finding bugs before users do and building small apps to learn new things. I'm looking for my first full-time role as a <strong>QA Tester or Software Developer</strong>.</p>
-    <div class="cta rv">
-      <a href="#projects" class="btn primary">See my projects ↓</a>
-      <a href="Preethi_A_R_Resume.pdf" class="btn" download>Download CV</a>
-      <a href="https://github.com/PreethiReddy-12" class="btn" target="_blank" rel="noopener">GitHub ↗</a>
+      <!-- the 3D avatar stands here (js/world.min.js); without WebGL the photo is shown instead -->
+      <div class="hero-stage">
+        <div class="av-slot hero-slot" data-slot="hero" data-gesture="wave" data-pose="hip" data-say="Hi, I'm Preethi! 👋" aria-hidden="true">
+          <img class="av-fallback" src="photo-cutout.webp" alt="" width="900" height="1222" decoding="async">
+        </div>
+        <div class="hc-badge hc-b1" aria-hidden="true"><span class="dot"></span>8 tests passed</div>
+        <div class="hc-badge hc-b2" aria-hidden="true">openToWork: <b>true</b></div>
+        <span class="av-hint mono" aria-hidden="true">click me</span>
+      </div>
     </div>
     <div class="stats rv">
       <div class="stat"><div class="n" data-count="8.9" data-dec="1">0</div><div class="mono">CGPA / 10</div></div>
       <div class="stat"><div class="n"><span data-count="14" id="repoCount">0</span><span>+</span></div><div class="mono">Public repos</div></div>
-      <div class="stat"><div class="n" data-count="1">0</div><div class="mono">Internship</div></div>
+      <div class="stat"><div class="n" data-count="3">0</div><div class="mono">Internships</div></div>
       <div class="stat"><div class="n">Top <span data-count="6">0</span></div><div class="mono">Docathon finalist</div></div>
     </div>
   </div>
@@ -741,17 +979,29 @@
   <!-- 01 ABOUT -->
   <section id="about">
     <div class="wrap">
-      <div class="sh rv"><div class="num">01 — About me</div><div><h2>Curious, careful,<br><em>always learning.</em></h2></div></div>
+      <div class="sh rv"><div class="num">01 — About me</div><div><h2>Curious, careful,<br><em>always learning.</em></h2></div>
+        <div class="av-slot sh-slot" data-slot="about" data-pose="think" data-say="A little about me ✨" aria-hidden="true"></div></div>
       <div class="about">
-        <div class="portrait rv">
-          <img src="photo-cutout.webp" alt="Portrait of Preethi A R">
-          <div class="cap"><span class="mono">● Bengaluru, Karnataka, India</span></div>
+        <div class="about-media">
+          <div class="portrait rv" id="portrait">
+            <div class="frame3d" id="frame3d">
+              <div class="frame-back" aria-hidden="true"></div>
+              <img src="photo-cutout.webp" alt="Portrait of Preethi A R" width="900" height="1222" loading="lazy" decoding="async">
+              <div class="cap"><span class="mono">● Bengaluru, Karnataka, India</span></div>
+            </div>
+          </div>
+          <div class="hero-card code-card rv" id="heroCard" aria-hidden="true">
+            <div class="hc-win">
+              <div class="term-bar"><i></i><i></i><i></i><span>preethi.ts</span></div>
+              <pre class="hc-code" id="hcCode"></pre>
+            </div>
+          </div>
         </div>
         <div class="bio rv">
-          <p>I just finished my B.E. in <em>Artificial Intelligence &amp; Machine Learning</em> and recently completed an internship at Electrobtech Innovations.</p>
+          <p>I just finished my B.E. in <em>Artificial Intelligence &amp; Machine Learning</em> completed internships at MindMatrix (Android app development) and Electrobtech Innovations, and I'm now a Developer Intern at PocketPlans Entertainment.</p>
           <p class="small">On the development side I worked on web features for the OMS with HTML, CSS and JavaScript alongside the dev team. On the testing side I automated user flows with Playwright, checked APIs in Postman, ran security scans with OWASP ZAP and wrote bug reports for developers. In my own time I build projects with React, Python and Kotlin so I understand the code I test.</p>
           <div class="facts">
-            <div><div class="mono">Internship</div><div class="v">Web Dev &amp; QA · Electrobtech</div></div>
+            <div><div class="mono">Currently</div><div class="v">Developer Intern · PocketPlans</div></div>
             <div><div class="mono">Degree</div><div class="v">B.E. AI &amp; ML · 2026</div></div>
             <div><div class="mono">Looking for</div><div class="v">QA / Developer roles</div></div>
           </div>
@@ -812,6 +1062,18 @@
           </div>
         </article>
 
+        <article class="hobby rv">
+          <div class="h-stage builder" id="siteBuilder" data-step="0">
+            <div class="mini-site" aria-hidden="true"><div class="ms-bar"><i></i><i></i><i></i></div><div class="ms-hero"></div><div class="ms-cards"><span></span><span></span><span></span></div></div>
+            <button class="btn sm build-btn" id="siteBuildBtn">Build</button>
+            <span class="h-hint mono" id="siteBuildMsg">build a site</span>
+          </div>
+          <div class="h-body">
+            <h3>Freelance web development</h3>
+            <p>I do freelance web development, building websites and web apps.</p>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -819,7 +1081,8 @@
   <!-- 02 PROJECTS -->
   <section id="projects">
     <div class="wrap">
-      <div class="sh rv"><div class="num">02 — Projects</div><div><h2>Things I've <em>built &amp; tested.</em></h2><p>Click a tab to filter. Each card links to its code on GitHub.</p></div></div>
+      <div class="sh rv"><div class="num">02 — Projects</div><div><h2>Things I've <em>built &amp; tested.</em></h2><p>Click a tab to filter. Each card links to its code on GitHub.</p></div>
+        <div class="av-slot sh-slot" data-slot="projects" data-pose="point" data-say="Here's what I've built & tested" aria-hidden="true"></div></div>
       <div class="filters rv" role="tablist" id="filters">
         <button class="on" data-f="all">All</button>
         <button data-f="testing">Testing</button>
@@ -829,14 +1092,14 @@
       </div>
       <div class="skill-filter" id="skillFilter" role="status">Showing projects that use <b id="skillName"></b><button id="skillClear">✕ Clear</button></div>
       <div class="grid" id="grid">
-        <article class="card rv" data-cat="testing web">
+        <article class="card rv" data-cat="testing web" data-intern="electrobtech">
           <div class="card-top"><span class="kind">Internship · Dev &amp; QA</span><span class="lang"><i style="background:#f1e05a"></i>JavaScript</span></div>
           <h3>Order Management System (OMS)</h3>
           <p>Helped develop features for Electrobtech's live web-based OMS, then tested it end to end: functional, API, performance and security checks, with bug reports and fix verification.</p>
           <div class="stack"><span class="chip">HTML &amp; CSS</span><span class="chip">JavaScript</span><span class="chip">Playwright</span><span class="chip">Postman</span><span class="chip">JMeter</span></div>
           <div class="private">Company project · code is private</div>
         </article>
-        <article class="card rv" data-cat="testing">
+        <article class="card rv" data-cat="testing" data-intern="electrobtech">
           <div class="card-top"><span class="kind">Internship · Security</span><span class="lang"><i style="background:#00549e"></i>OWASP ZAP</span></div>
           <h3>Web App Testing &amp; Security Scan</h3>
           <p>Wrote end-to-end and unit tests for the company's web app, tested REST APIs and reported OWASP ZAP findings so they were fixed before release.</p>
@@ -860,10 +1123,10 @@
             <a class="btn sm" href="https://github.com/PreethiReddy-12/finance-dashboard" target="_blank" rel="noopener">Code ↗</a>
           </div>
         </article>
-        <article class="card rv" data-cat="mobile">
-          <div class="card-top"><span class="kind">Mobile · Android</span><span class="lang"><i style="background:#a97bff"></i>Kotlin</span></div>
+        <article class="card rv" data-cat="mobile" data-intern="mindmatrix">
+          <div class="card-top"><span class="kind">Internship · Android</span><span class="lang"><i style="background:#a97bff"></i>Kotlin</span></div>
           <h3>Namma Platform</h3>
-          <p>An Android app for railway passengers that shows station info, upcoming trains, platforms and coach layouts, with Kannada voice announcements.</p>
+          <p>Built during my MindMatrix internship: an Android app for railway passengers that shows station info, upcoming trains, platforms and coach layouts, with Kannada voice announcements.</p>
           <div class="stack"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span></div>
           <div class="actions"><a class="btn sm" href="https://github.com/PreethiReddy-12/NammaPlatform" target="_blank" rel="noopener">Code ↗</a></div>
         </article>
@@ -903,11 +1166,19 @@
   <!-- 03 SKILLS -->
   <section id="skills">
     <div class="wrap">
-      <div class="sh rv"><div class="num">03 — Skills</div><div><h2>What I <em>work with.</em></h2></div></div>
+      <div class="sh rv"><div class="num">03 — Skills</div><div><h2>What I <em>work with.</em></h2></div>
+        <div class="av-slot sh-slot" data-slot="skills" data-pose="present" data-say="Spin the globe, then click a skill!" aria-hidden="true"></div></div>
+      <div class="skills-3d">
+      <div class="globe-wrap rv" id="globeWrap" aria-hidden="true">
+        <div class="g-core"></div>
+        <div class="globe" id="globe"><div class="g-sphere" id="gSphere"><i></i><i></i><i></i><i></i></div></div>
+        <span class="mono globe-hint">drag to spin · click a skill</span>
+      </div>
       <div class="skills rv">
         <div class="skill-row"><h4>Testing</h4><div class="chips"><span class="chip">Manual testing</span><span class="chip">Playwright</span><span class="chip">Postman</span><span class="chip">JMeter</span><span class="chip">OWASP ZAP</span><span class="chip">Bug reporting</span></div></div>
         <div class="skill-row"><h4>Languages &amp; web</h4><div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">HTML &amp; CSS</span><span class="chip">React</span><span class="chip">SQL</span></div></div>
         <div class="skill-row"><h4>Tools</h4><div class="chips"><span class="chip">Git &amp; GitHub</span><span class="chip">VS Code</span><span class="chip">Agile / Scrum</span></div></div>
+      </div>
       </div>
       <p class="mono skill-hint rv">Tip: click a skill to see the projects where I used it.</p>
     </div>
@@ -916,7 +1187,8 @@
   <!-- 04 PLAYGROUND -->
   <section id="playground">
     <div class="wrap">
-      <div class="sh rv"><div class="num">04 — Playground</div><div><h2>Build it. <em>Break it.</em></h2><p>Pick a side: build a small app as a developer, or test one as a tester.</p></div></div>
+      <div class="sh rv"><div class="num">04 — Playground</div><div><h2>Build it. <em>Break it.</em></h2><p>Pick a side: build a small app as a developer, or test one as a tester.</p></div>
+        <div class="av-slot sh-slot" data-slot="playground" data-pose="laptop" data-say="Build it or break it, your call 😄" aria-hidden="true"></div></div>
       <div class="modes rv" role="tablist" aria-label="Playground mode">
         <button role="tab" id="modeDev" aria-selected="true" aria-controls="devPanel" class="on">Developer</button>
         <button role="tab" id="modeTest" aria-selected="false" aria-controls="testPanel">Tester</button>
@@ -1000,8 +1272,18 @@
   <!-- 05 JOURNEY -->
   <section id="journey">
     <div class="wrap">
-      <div class="sh rv"><div class="num">05 — Journey</div><div><h2>So <em>far.</em></h2></div></div>
-      <div class="tl">
+      <div class="sh rv"><div class="num">05 — Journey</div><div><h2>So <em>far.</em></h2></div>
+        <div class="av-slot sh-slot" data-slot="journey" data-pose="walk" data-say="My journey so far 🚶‍♀️" aria-hidden="true"></div></div>
+      <div class="tl" id="tl">
+        <div class="step rv">
+          <div class="mono">Dec 2026 — Present</div>
+          <h3>Developer Intern</h3>
+          <div class="org">PocketPlans Entertainment Pvt. Ltd., Bengaluru</div>
+          <ul>
+            <li>Joined the core engineering team after a 15-day technical training and assessment; hybrid role with daily stand-ups.</li>
+            <li>Automation &amp; workflow integration: build web automation workflows, testing integrations and automated pipeline scripts, and support development of the company's digital platforms.</li>
+          </ul>
+        </div>
         <div class="step rv">
           <div class="mono">Jun 2026 — Sep 2026</div>
           <h3>Web Development &amp; QA Intern</h3>
@@ -1012,6 +1294,15 @@
             <li>Tested the OMS end to end, from feature checks to defect reports.</li>
             <li>Used Playwright, Postman, JMeter, OWASP ZAP and Lighthouse for functional, API, performance and security testing.</li>
             <li>Worked with developers in Agile sprints on bug fixes and documentation, using Git and GitHub.</li>
+          </ul>
+        </div>
+        <div class="step rv">
+          <div class="mono">Feb 2026 — May 2026</div>
+          <h3>Android App Developer Intern</h3>
+          <div class="org">MindMatrix.io (CL Infotech Pvt. Ltd.), Bengaluru</div>
+          <ul>
+            <li>VTU 8th-semester internship in Android app development using GenAI: feature implementation, testing, documentation and cross-functional collaboration.</li>
+            <li>Built Namma Platform in Kotlin and Jetpack Compose: an Android app for railway passengers with station info, upcoming trains, platforms, coach layouts and Kannada voice announcements.</li>
           </ul>
         </div>
         <div class="step rv">
@@ -1051,8 +1342,13 @@
   <!-- 06 CONTACT -->
   <section id="contact">
     <div class="wrap">
-      <div class="mono rv">06 — Contact</div>
-      <h2 class="big-cta rv">Hiring a fresher?<br><em>Let's talk.</em></h2>
+      <div class="cta-row">
+        <div>
+          <div class="mono rv">06 — Contact</div>
+          <h2 class="big-cta rv">Hiring a fresher?<br><em>Let's talk.</em></h2>
+        </div>
+        <div class="av-slot contact-slot" data-slot="contact" data-gesture="wave" data-pose="call" data-say="Let's talk! 📞" aria-hidden="true"></div>
+      </div>
 
       <form class="composer rv" id="composer" novalidate>
         <div class="cm-head">
@@ -1159,7 +1455,7 @@
 
   // header, progress bar, active link, back-to-top
   const hdr = document.getElementById('hdr'), progress = document.getElementById('progress'), totop = document.getElementById('totop');
-  const navLinks = [...document.querySelectorAll('.links a')];
+  const navLinks = [...document.querySelectorAll('.links a[href^="#"]')];
   const sections = navLinks.map(a => document.querySelector(a.getAttribute('href')));
   function onScroll() {
     hdr.classList.toggle('scrolled', scrollY > 20);
@@ -1205,6 +1501,7 @@
     '  <span class="pr">location</span>: <span class="st">"Bengaluru, India"</span>,',
     '  <span class="pr">degree</span>: <span class="st">"B.E. AI &amp; ML · 2026"</span>,',
     '  <span class="pr">cgpa</span>: <span class="bo">8.9</span>,',
+    '  <span class="pr">now</span>: <span class="st">"Developer Intern @ PocketPlans"</span>,',
     '  <span class="pr">tests</span>: [<span class="st">"Playwright"</span>, <span class="st">"Postman"</span>, <span class="st">"JMeter"</span>],',
     '  <span class="pr">builds</span>: [<span class="st">"React"</span>, <span class="st">"JavaScript"</span>, <span class="st">"Python"</span>],',
     '  <span class="pr">openToWork</span>: <span class="bo">true</span>,',
@@ -1213,20 +1510,27 @@
     '<span class="cm">// hire(preethi) → great decision</span>',
   ];
   function setCardRole(role) { const el = document.getElementById('hcRole'); if (el) el.textContent = `"Aspiring ${role}"`; }
-  if (getComputedStyle(heroCard).display !== 'none' && !reduce) {
-    let li = 0;
-    (function nextLine() {
-      hcCode.innerHTML = hcLines.slice(0, ++li).join('\n') + '<span class="cur"></span>';
-      if (li < hcLines.length) setTimeout(nextLine, li === 1 ? 500 : 170);
-    })();
-  } else hcCode.innerHTML = hcLines.join('\n') + '<span class="cur"></span>';
+  // the code card now sits under the portrait in About: it types itself out when it scrolls into view
+  hcCode.innerHTML = reduce ? hcLines.join('\n') + '<span class="cur"></span>' : '<span class="cur"></span>';
+  if (!reduce) {
+    const hcIO = new IntersectionObserver(es => {
+      if (!es[0].isIntersecting) return; hcIO.disconnect();
+      let li = 0;
+      (function nextLine() {
+        hcCode.innerHTML = hcLines.slice(0, ++li).join('\n') + '<span class="cur"></span>';
+        if (li < hcLines.length) setTimeout(nextLine, li === 1 ? 500 : 170);
+      })();
+    }, { threshold: .4 });
+    hcIO.observe(heroCard);
+  }
+  // About: the portrait is a layered 3D frame that turns toward the pointer
   if (finePointer && !reduce) {
-    const heroEl = document.querySelector('.hero');
-    heroEl.addEventListener('pointermove', e => {
-      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-      heroCard.style.setProperty('--ry', (x * 12 - 4) + 'deg'); heroCard.style.setProperty('--rx', (-y * 8 + 2) + 'deg');
+    const portraitEl = document.getElementById('portrait'), frame = document.getElementById('frame3d');
+    portraitEl.addEventListener('pointermove', e => {
+      const r = portraitEl.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      frame.style.setProperty('--fy', (x * 22) + 'deg'); frame.style.setProperty('--fx', (-y * 16) + 'deg');
     });
-    heroEl.addEventListener('pointerleave', () => { heroCard.style.removeProperty('--ry'); heroCard.style.removeProperty('--rx'); });
+    portraitEl.addEventListener('pointerleave', () => { frame.style.removeProperty('--fy'); frame.style.removeProperty('--fx'); });
   }
 
   const roles = ['QA Engineer', 'Software Developer', 'Test Automation Engineer'];
@@ -1310,6 +1614,62 @@
     chip.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
 
+  // skills globe: the same skills as the list, spread over a sphere you can spin.
+  // It's a visual copy (aria-hidden), so keyboard and screen-reader users use the list.
+  (function globe() {
+    const wrap = document.getElementById('globeWrap'), g = document.getElementById('globe'), sphere = document.getElementById('gSphere');
+    const groups = [...document.querySelectorAll('.skill-row')].map((row, gi) => [...row.querySelectorAll('.chip')].map(ch => ({ skill: ch.textContent.trim(), gi, src: ch })));
+    const items = groups.flat();
+    const n = items.length, golden = Math.PI * (3 - Math.sqrt(5));
+    items.forEach((it, i) => {
+      const y = 1 - (i + .5) / n * 2, r = Math.sqrt(1 - y * y), th = i * golden;
+      it.p = [Math.cos(th) * r, y, Math.sin(th) * r];
+      const b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.className = 'g-chip g' + it.gi; b.textContent = it.skill;
+      if (it.src.title) b.title = it.src.title;
+      if (it.src.classList.contains('none')) b.classList.add('none');
+      b.addEventListener('click', () => { if (!dragged) it.src.click(); });
+      g.appendChild(b); it.el = b;
+    });
+    let R = 170, ry = 0, rx = -.25, vy = reduce ? 0 : .0035, vx = 0, hover = false, drag = null, dragged = false, visible = false;
+    const size = () => { R = Math.min(wrap.clientWidth * .42, wrap.clientHeight * .43, 215); };
+    function draw() {
+      const cy = Math.cos(ry), sy = Math.sin(ry), cx = Math.cos(rx), sx = Math.sin(rx);
+      items.forEach(it => {
+        const [x0, y0, z0] = it.p;
+        const x1 = x0 * cy + z0 * sy, z1 = -x0 * sy + z0 * cy;       // rotateY, as CSS does it
+        const y2 = y0 * cx - z1 * sx, z2 = y0 * sx + z1 * cx;        // then rotateX
+        const d = (z2 + 1) / 2;
+        it.el.style.transform = `translate(-50%, -50%) translate3d(${x1 * R}px, ${y2 * R}px, ${z2 * R}px)`;
+        it.el.style.opacity = (.28 + d * .72).toFixed(3);
+        it.el.style.pointerEvents = d < .38 ? 'none' : '';
+      });
+      sphere.style.transform = `rotateX(${-rx}rad) rotateY(${ry}rad)`;
+      sphere.style.width = sphere.style.height = R * 2 + 'px';
+    }
+    function tick() {
+      if (visible) {
+        if (!drag) { ry += hover ? vy * .15 : vy; rx += vx; vx *= .94; if (Math.abs(vy) > .0035 && !reduce) vy *= .96; rx = Math.max(-1.1, Math.min(1.1, rx)); }
+        draw();
+      }
+      requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(wrap);
+    wrap.addEventListener('pointerenter', () => { hover = true; });
+    wrap.addEventListener('pointerleave', () => { hover = false; });
+    wrap.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY }; dragged = false; wrap.classList.add('drag'); });
+    addEventListener('pointermove', e => {
+      if (!drag) return;
+      const dx = e.clientX - drag.lx, dy = e.clientY - drag.ly; drag.lx = e.clientX; drag.ly = e.clientY;
+      if (Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 6) dragged = true;
+      ry += dx * .008; rx += dy * .006; rx = Math.max(-1.1, Math.min(1.1, rx)); vy = dx * .008; vx = dy * .002;
+      if (reduce) draw();
+    });
+    const release = () => { if (!drag) return; drag = null; wrap.classList.remove('drag'); if (reduce) vy = 0; setTimeout(() => { dragged = false; }, 0); };
+    addEventListener('pointerup', release); addEventListener('pointercancel', release);
+    addEventListener('resize', () => { size(); draw(); }, { passive: true });
+    size(); draw(); requestAnimationFrame(tick);
+  })();
+
   // whole card opens its GitHub repo (buttons inside still work on their own)
   cards.forEach(c => {
     const code = [...c.querySelectorAll('.actions a')].find(a => a.href.includes('github.com'));
@@ -1324,17 +1684,36 @@
     c.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target === c) open(); });
   });
 
-  // card tilt + glow
+  // card tilt + glow (projects tilt the most; timeline, achievement and hobby cards a little)
   if (finePointer && !reduce) {
-    cards.forEach(c => {
+    const tilters = [...cards.map(c => [c, 9]), ...[...document.querySelectorAll('.step, .creds > div, .hobby')].map(c => [c, 4])];
+    tilters.forEach(([c, deg]) => {
       c.addEventListener('pointermove', e => {
+        if (c.matches('.card, .step') && !c.classList.contains('settled')) return;
         const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
         c.style.setProperty('--cx', x * 100 + '%'); c.style.setProperty('--cy', y * 100 + '%');
-        c.style.transform = `perspective(800px) rotateX(${(0.5 - y) * 5}deg) rotateY(${(x - 0.5) * 5}deg) translateY(-3px)`;
+        c.style.transform = `perspective(900px) rotateX(${(0.5 - y) * deg}deg) rotateY(${(x - 0.5) * deg}deg) translateY(-4px)`;
       });
       c.addEventListener('pointerleave', () => { c.style.transform = ''; });
     });
   }
+  // project cards and timeline steps fly in from depth one after another, then switch to quick hover transitions
+  [...cards, ...document.querySelectorAll('.step')].forEach(c => {
+    const sib = [...c.parentElement.children].filter(x => x.matches('.card, .step'));
+    c.style.setProperty('--d', (reduce ? 0 : (sib.indexOf(c) % 3) * .09) + 's');
+    const settle = () => setTimeout(() => c.classList.add('settled'), reduce ? 0 : 1100);
+    if (c.classList.contains('in')) settle();
+    else new MutationObserver((m, o) => { if (c.classList.contains('in')) { o.disconnect(); settle(); } }).observe(c, { attributes: true, attributeFilter: ['class'] });
+  });
+
+  // journey: the timeline line lights up as you scroll, and each step's node glows once reached
+  const tl = document.getElementById('tl'), tlSteps = [...tl.querySelectorAll('.step')];
+  function tlUpdate() {
+    const r = tl.getBoundingClientRect(), mid = innerHeight * .6;
+    tl.style.setProperty('--tlp', Math.min(Math.max((mid - r.top) / r.height, 0), 1).toFixed(3));
+    tlSteps.forEach(s => s.classList.toggle('lit', s.getBoundingClientRect().top + 30 < mid));
+  }
+  addEventListener('scroll', tlUpdate, { passive: true }); addEventListener('resize', tlUpdate, { passive: true }); tlUpdate();
 
   // test playground
   const term = document.getElementById('term'), runBtn = document.getElementById('runBtn'), bugBtn = document.getElementById('bugBtn');
@@ -1693,6 +2072,15 @@
     if (reduce && wrLine >= lines.length) { writeBtn.textContent = 'New page'; toast('Page finished!'); }
   });
 
+  // off screen: freelance site builder
+  const siteBuilder = document.getElementById('siteBuilder'), siteBuildBtn = document.getElementById('siteBuildBtn'), siteBuildMsg = document.getElementById('siteBuildMsg');
+  const siteBuildText = ['build a site', 'hero section added', 'cards added', 'tested & live ✓'];
+  siteBuildBtn.addEventListener('click', () => {
+    let st = (+siteBuilder.dataset.step + 1) % 4; siteBuilder.dataset.step = st; siteBuildMsg.textContent = siteBuildText[st];
+    siteBuildBtn.textContent = st === 3 ? '↻ Rebuild' : 'Build';
+    if (st === 3) toast('Site shipped!');
+  });
+
   // off screen: garden
   const garden = document.getElementById('garden'), waterBtn = document.getElementById('waterBtn'), drops = document.getElementById('drops'), gardenMsg = document.getElementById('gardenMsg');
   const gardenText = ['help it grow', 'a sprout!', 'growing nicely', 'almost there…', 'it bloomed'];
@@ -1756,6 +2144,7 @@ Subject: ${cmSubject.textContent}
 
 ${body}`;
     const box = document.getElementById('cmSendTo'); box.hidden = false;
+    document.dispatchEvent(new CustomEvent('portfolio:sent'));
     box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
     document.getElementById('cmGmail').focus({ preventScroll: true });
   });
@@ -1781,10 +2170,10 @@ ${body}`;
   const cmds = {
     help() {
       out('<span class="c-mute">Available commands:</span>');
-      [['whoami', 'who I am'], ['skills', 'what I work with'], ['projects', 'things I have built and tested'], ['experience', 'my internship'],
+      [['whoami', 'who I am'], ['skills', 'what I work with'], ['projects', 'things I have built and tested'], ['experience', 'my internships'],
        ['education', 'where I studied'], ['contact', 'how to reach me'], ['hire', 'the best command'], ['cv', 'download my CV'],
        ['open <name>', 'github, linkedin or instagram'], ['theme', 'switch dark / light'], ['color <name>', Object.keys(accentNames).join(', ')],
-       ['pet', 'show or hide Jimmy the dog'], ['clear', 'clear the screen']].forEach(([c, d]) => row(c, `<span class="c-mute">${d}</span>`));
+       ['pet', 'show or hide Jimmy the dog'], ['wave', 'wave at the 3D me'], ['clear', 'clear the screen']].forEach(([c, d]) => row(c, `<span class="c-mute">${d}</span>`));
     },
     whoami() {
       out('Preethi A R');
@@ -1804,11 +2193,21 @@ ${body}`;
       });
     },
     experience() {
+      out('<span class="c-acc">Developer Intern</span> · PocketPlans Entertainment, Bengaluru');
+      out('<span class="c-mute">Dec 2026 to present</span>');
+      out('  ✓ Web automation workflows, testing integrations and pipeline scripts');
+      out('  ✓ Development support for the company\'s digital platforms');
+      out('');
       out('<span class="c-acc">Web Development &amp; QA Intern</span> · Electrobtech Innovations, Bengaluru');
       out('<span class="c-mute">Jun 2026 to Sep 2026</span>');
       out('  ✓ Built and improved features of the web-based OMS');
       out('  ✓ Tested it end to end: functional, API, performance, security');
       out('  ✓ Agile sprints with Git and GitHub');
+      out('');
+      out('<span class="c-acc">Android App Developer Intern</span> · MindMatrix.io (CL Infotech)');
+      out('<span class="c-mute">Feb 2026 to May 2026</span>');
+      out('  ✓ Android app development using GenAI (VTU 8th-semester internship)');
+      out('  ✓ Built Namma Platform in Kotlin + Jetpack Compose');
     },
     education() {
       row('2022–26', 'B.E. AI &amp; ML, The Oxford College of Engineering · CGPA 8.9');
@@ -1837,6 +2236,10 @@ ${body}`;
       setAccent(arg, true); out(`Colour mood set to ${accentNames[arg]}.`);
     },
     colour(arg) { cmds.color(arg); },
+    wave() {
+      if (!document.documentElement.classList.contains('has-3d')) return out('<span class="c-mute">The 3D view is off in this browser, but hello anyway! 👋</span>');
+      out('👋 Waving back at you!'); document.dispatchEvent(new CustomEvent('portfolio:react', { detail: { say: 'Hi from the terminal! 👋' } }));
+    },
     pet() { setPet(pet.hidden, true); out(pet.hidden ? 'Jimmy is taking a nap.' : 'Jimmy is back, tail wagging.'); },
     ls() { out('about.txt  projects/  skills.json  resume.pdf'); },
     cat(arg) { ({ 'about.txt': cmds.whoami, 'skills.json': cmds.skills, 'resume.pdf': () => out('<span class="c-mute">binary file. Try: cv</span>') }[arg] || (() => out(`<span class="c-warn">cat: ${escT(arg || '')}: no such file</span>`)))(); },
@@ -1845,7 +2248,7 @@ ${body}`;
     echo(...a) { out(escT(a.join(' '))); },
     clear() { cliOut.innerHTML = ''; },
   };
-  const visible = ['help', 'whoami', 'skills', 'projects', 'experience', 'education', 'contact', 'hire', 'cv', 'open', 'theme', 'color', 'pet', 'ls', 'cat', 'clear'];
+  const visible = ['help', 'whoami', 'skills', 'projects', 'experience', 'education', 'contact', 'hire', 'cv', 'open', 'theme', 'color', 'pet', 'wave', 'ls', 'cat', 'clear'];
   const hist = []; let hIdx = 0;
   function runCli(raw) {
     const line = raw.trim();
@@ -1880,11 +2283,11 @@ ${body}`;
   const pet = document.getElementById('pet'), petBubble = document.getElementById('petBubble'), petClose = document.getElementById('petClose');
   // the dog introduces itself first, then only talks about Preethi
   const petIntro = "Hi, I am Jimmy, Preethi's companion";
-  const petLines = ['Preethi has a B.E. in AI & ML', 'She graduated with a CGPA of 8.9!', 'She interned at Electrobtech Innovations',
+  const petLines = ['Preethi has a B.E. in AI & ML', 'She graduated with a CGPA of 8.9!', 'She interned at Electrobtech Innovations', 'She is a Developer Intern at PocketPlans Entertainment', 'She built Android apps in her MindMatrix internship',
     'She tests with Playwright, Postman & JMeter', 'She builds Python apps with Generative AI', 'Her Medical Scribe was a Top 6 Docathon finalist',
     'She finds bugs before users do', 'She runs security scans with OWASP ZAP', 'She built a sign language recognition system',
     'She is a Smile Foundation scholar', 'She tests AND builds', 'She is open to work. Hire Preethi!', 'She is based in Bengaluru',
-    'Her CV is worth a read!', 'She knows SQL and PostgreSQL too'];
+    'Her CV is worth a read!', 'She knows SQL and PostgreSQL too', 'She does freelance web development', 'She loves gardening, like me loving walks!', 'She takes great photos on her phone'];
   let petOrder = [], petNext = 0, petIntroduced = false;
   function nextPetLine() {
     if (!petIntroduced) { petIntroduced = true; return petIntro; }
@@ -2044,6 +2447,7 @@ ${body}`;
     ['', 'Run the demo tests', 'Action', () => { setMode('test'); goTo('playground')(); setTimeout(() => runBtn.click(), 500); }],
     ['', 'Find a bug (demo)', 'Action', () => { setMode('test'); goTo('playground')(); setTimeout(() => bugBtn.click(), 500); }],
     ['', 'Show / hide Jimmy the dog', 'Action', () => setPet(pet.hidden, true)],
+    ['', 'Wave at 3D Preethi', 'Action', () => document.dispatchEvent(new CustomEvent('portfolio:react', { detail: { say: 'Hello there! 👋' } }))],
     ['', 'Copy email address', 'Action', copyEmail],
     ['', 'Open the terminal', 'Action', () => { setMode('cli'); goTo('playground')(); setTimeout(() => cliIn.focus({ preventScroll: true }), 600); }],
     ['', 'Write me a message', 'Action', () => { goTo('contact')(); setTimeout(() => cmName.focus({ preventScroll: true }), 600); }],
@@ -2083,6 +2487,11 @@ ${body}`;
   if (/Mac|iPhone|iPad/.test(navigator.platform)) document.getElementById('kBtn').textContent = '⌘ K';
 
   document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+<script type="module" src="js/world.min.js"></script>
+<script>
+  // if the 3D module can't load (old browser, offline, blocked), show the photo instead
+  setTimeout(() => { const c = document.documentElement.classList; if (!c.contains('has-3d') && !c.contains('no-3d')) { c.remove('w3d'); c.add('no-3d'); } }, 9000);
 </script>
 </body>
 </html>
