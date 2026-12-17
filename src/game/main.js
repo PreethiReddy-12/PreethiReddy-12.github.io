@@ -41,7 +41,15 @@ if (touch) html.classList.add('touch');
 
 async function boot() {
   if (html.classList.contains('no-gl')) return;
-  if (touch) $('#ctlList').innerHTML = '<div><b>Joystick</b>walk</div><div><b>Push far</b>run</div><div><b>⤒</b>jump</div><div><b>Drag</b>look around</div><div><b>E</b>interact</div><div><b>☰</b>menu &amp; map</div>';
+  if (touch) {
+    $('#ctlList').innerHTML = '<div><b>Joystick</b>walk</div><div><b>Push far</b>run</div><div><b>⤒</b>jump</div><div><b>Drag</b>look around</div><div><b>E</b>interact</div><div><b>Tap</b>signs &amp; screens</div><div><b>⚡</b>shortcuts</div><div><b>☰</b>menu &amp; map</div><div><b>Jimmy</b>follows you 🐶</div>';
+    $('#hint').innerHTML = '<b class="th-title">How to play</b>' +
+      '<span><span class="kbd">🕹 Joystick</span> walk · push far to run</span><span><span class="kbd">Drag screen</span> look around</span>' +
+      '<span><span class="kbd">⤒</span> jump</span><span><span class="kbd">E</span> interact at glowing markers</span>' +
+      '<span><span class="kbd">Tap</span> signs, screens &amp; buildings</span><span><span class="kbd">⚡</span> shortcuts</span><span><span class="kbd">☰</span> map &amp; fast travel</span>' +
+      '<small class="th-close">Tap to hide</small>';
+    $('#hint').addEventListener('click', () => $('#hint').classList.add('fade'));
+  }
 
   /* renderer + software-GPU check */
   const canvas = $('#game');
