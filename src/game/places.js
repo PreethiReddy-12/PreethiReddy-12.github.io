@@ -173,14 +173,6 @@ export function buildTown(scene, env, content, quality) {
   build();
   /* ======================= B. COLLEGE CAMPUS (0, -70) ======================= */
   path([[0, -16], [0, -40]], 5); path([[0, -40], [0, -79]], 6, M.pavingWarm);
-  // compound wall: brick with a concrete coping, piers every few metres
-  const wall = (x, z, w, d) => {
-    B.box(M.brick, w, 1.75, d, x, 0, z); B.box(M.curb, w + .12, .12, d + .12, x, 1.75, z);
-    const along = w > d, len = along ? w : d, n = Math.floor(len / 4.5);
-    for (let i = 0; i <= n; i++) { const o = -len / 2 + i * len / n; B.box(M.brick, along ? .45 : d + .2, 2.05, along ? d + .2 : .45, x + (along ? o : 0), 0, z + (along ? 0 : o)); B.box(M.curb, along ? .55 : d + .3, .1, along ? d + .3 : .55, x + (along ? o : 0), 2.05, z + (along ? 0 : o)); }
-    solid(x, z, w, d, 1.8, '#cdbfa5', false);
-  };
-  wall(-25, -40, 41, .5); wall(25, -40, 41, .5); wall(-45.5, -68.5, .5, 57); wall(45.5, -68.5, .5, 57); wall(0, -97, 91.5, .5);
   // main gate: stone piers, a beam carrying the name, and open steel gates
   for (const x of [-4.2, 4.2]) { B.box(M.stone, 1.6, .4, 1.6, x, 0, -40); B.box(M.stone, 1.4, 5.1, 1.4, x, .4, -40); B.box(M.stone, 1.7, .5, 1.7, x, 5.5, -40); solid(x, -40, 1.4, 1.4, 6, '#b9573b'); }
   B.box(M.stone, 10, .9, 1, 0, 5.1, -40);
@@ -241,7 +233,7 @@ export function buildTown(scene, env, content, quality) {
   flowerBed(-15, -48, 8, 2); flowerBed(15, -70, 8, 2); flowerBed(-15, -70, 8, 2);
   bench(-12, -66, 0); bench(12, -66, 0); bench(-18, -76, 0);
   for (const [x, z] of [[-38, -46], [-40, -78], [38, -46], [40, -78], [-38, -92], [38, -92], [-20, -46], [20, -46]]) tree(x, z, 1.2);
-  // hedges along the compound wall
+  // hedges along the campus edge
   for (let x = -42; x <= 42; x += 2.2) if (Math.abs(x) > 8) env.addTree(x, -41.6, .7, 'bush');
   // parking: asphalt bays with painted lines and a few parked cars
   { const px = -32, pz = -79;

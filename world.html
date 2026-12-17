@@ -252,6 +252,11 @@
   }
   @media (max-height: 500px) { #mini { width: 100px; height: 100px; } .loc .prog { display: none; } #stick { bottom: 14px; } }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  /* the title screens scroll when they are taller than the screen (phones, short laptop screens) */
+  #loader, #fallback { display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  #fallback[hidden] { display: none; }
+  #loader > .title-card, #fallback > .title-card { margin: auto; flex-shrink: 0; }
+  @media (max-width: 600px), (max-height: 760px) { #loader > .title-card { margin-top: auto !important; margin-bottom: auto; padding: 22px 18px 18px; } .title-pic { width: 84px; height: 92px; } .title-card h1 { margin: 6px 0 6px; } }
 </style>
 </head>
 <body>
